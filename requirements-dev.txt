@@ -6,6 +6,6 @@ pytest==9.2.0
 
 # Needed so unit tests can import Lambda modules and CDK stacks locally.
 boto3==1.40.0
-pypdf==6.21.4
+pypdf==7.2.0
 aws-cdk-lib==2.268.0
 constructs==10.8.1
