@@ -8,4 +8,4 @@
 boto3==1.40.0
 
 # PDF text extraction (pure Python, no native wheels -> portable bundling).
-pypdf==6.21.4
+pypdf==7.2.0
